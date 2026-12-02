@@ -18,3 +18,4 @@
 | 2026-11-18 | [連結](https://hackmd.io/@411321261/HJrSr53Czx) | 確認龍舟方向：水上資料等教授、室內資料跟學長姐拿 |
 | 2026-11-26 | [連結](https://hackmd.io/@sheeeep/S1mpl5EkQx) | 龍舟專題進報告，跟體育中心拿室外資料集、跟學長姐拿程式碼|
 | 2026-11-30 | [連結](https://hackmd.io/@c6jj3-YCT2GTWh_4-KyUxw/SkQAZZ3k7g) | 和體育系陳老師第一次開會，確認龍舟方向為先對上屆遺留問題進行優化|
+| 2026-12-02 | [連結](https://hackmd.io/@sheeeep/BymyD0TkXl) | 龍舟專題進度報告，跟學長姐拿權重、確認模型問題發生原因|
